@@ -1,1 +1,2 @@
-Welcome to the xeon-empire-of-heroes wiki!
+# Welcome
+In this wiki you will find further information about the game.
